@@ -1,0 +1,7 @@
+Annual Return     : 23.01%
+Annual Volatility : 22.85%
+VaR 95% Hist      : -1.86%
+VaR 95% Param     : -2.28%
+CVaR 95%          : -3.26%
+Sharpe Ratio      : 0.70
+Max Drawdown      : -34.26%
